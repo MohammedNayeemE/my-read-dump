@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T15:15:30.594Z",
+  "books": [
+    {
+      "id": "ac490730-cbb7-4014-98b3-052141d12088",
+      "title": "White Nights",
+      "authors": [
+        "Fiódor Dostoievski"
+      ],
+      "year": 2016,
+      "isbn": "",
+      "cover": "https://covers.openlibrary.org/b/id/14598226-L.jpg",
+      "rating": "goforit",
+      "finishedOn": "2026-11-26",
+      "note": "thoughts. I mean this is my first dostoevsky book, and he is fucking yapper ngl.\nreagarding the book, I mean great and kinda relatable ngl.\n\nThe story can be controversial with respect to Nastenksa and the narrator both are right in their POV. and I get why the narrator behaves like that.",
+      "createdAt": "2026-12-26T14:06:45.858Z",
+      "updatedAt": "2026-12-26T14:17:05.213Z"
+    },
+    {
+      "id": "aeaca864-a6f6-4beb-9989-1b86b3e9e108",
+      "title": "And Then There Were None",
+      "authors": [
+        "Agatha Christie"
+      ],
+      "year": 1939,
+      "isbn": "",
+      "cover": "https://covers.openlibrary.org/b/id/11172296-L.jpg",
+      "rating": "timepass",
+      "finishedOn": "2026-10-31",
+      "note": "kinda underwhelming tbh, I had high expectation from this book, after reading about \"Agatha\" but this book kinda disappointed me, \nespecially the writing style may be me, because this was too old english and didn't understand a lot of pun written in it..\n\nmostly skimmed through the story and what I didn't like in this book is basically the author took out the power to discover the culprit in middle of the story , after one point I was just rushing to finish and see what is exactly happening",
+      "createdAt": "2026-12-26T14:10:50.253Z",
+      "updatedAt": "2026-12-26T14:17:05.213Z"
+    },
+    {
+      "id": "46801e03-2f60-4290-8ae7-bd3731438ed4",
+      "title": "Days at the Torunka Café",
+      "authors": [
+        "Satoshi Yagisawa",
+        "Eric Ozawa"
+      ],
+      "year": 2025,
+      "isbn": "",
+      "cover": "https://covers.openlibrary.org/b/id/15151455-L.jpg",
+      "rating": "goforit",
+      "finishedOn": "2026-08-20",
+      "note": "bhai great book, great book honestly.\nbasically has 3 chapters and each chapter with a different story but the plot continues along with chapters.\nsecond chapter was really emotional and touched my heart.\nI liked the writing easy , fast-paced absolutely my style of reading.\ngives a rich feeling after finishing the book. ",
+      "createdAt": "2026-12-26T14:18:29.075Z",
+      "updatedAt": "2026-12-26T14:21:57.512Z"
+    },
+    {
+      "id": "9d25a028-b453-427f-ad22-d5c557aeada1",
+      "title": "The Silent Patient",
+      "authors": [
+        "Alex Michaelides"
+      ],
+      "year": 2018,
+      "isbn": "",
+      "cover": "https://covers.openlibrary.org/b/id/9407338-L.jpg",
+      "rating": "goforit",
+      "finishedOn": "2026-09-10",
+      "note": "mixed feelings after I finished the booked. \ni kinda felt betrayed after finishing the story , not because of the way the author brought the plot twist but I felt betrayed because I got too much attached to the narrator (M.c) and once the truth was revealed I felt really bad and I confused this feeling with the actual rating of the book.\n\nafter few days , I thought about the whole story and writing and I would say this is a solid book, again the writing is my style so yeah great book.\nand the twist was mind blowing . ",
+      "createdAt": "2026-12-26T14:22:37.152Z",
+      "updatedAt": "2026-12-26T14:26:51.030Z"
+    },
+    {
+      "id": "3fefe445-7838-44b8-b7ec-34f23589d3e1",
+      "title": "Der Proceß",
+      "authors": [
+        "Franz Kafka"
+      ],
+      "year": 1924,
+      "isbn": "9780241197790",
+      "cover": "https://covers.openlibrary.org/b/id/997423-L.jpg",
+      "rating": "goforit",
+      "finishedOn": "2026-08-10",
+      "note": "I like kafka, his writing even though old but still it doesn't bore me.\nespecially in this book, he makes you feel the same frustation that the (M.c) is feeling inside the plot, till the very end.\nthere are lot of theories around the story which I really loved after finishing the story, \ngreat book, \nside not, I kinda felt kafka was fullfilling his fantasies in the plot, you would understand once you read it 😉 ",
+      "createdAt": "2026-12-26T14:28:40.151Z",
+      "updatedAt": "2026-12-26T15:05:44.900Z"
+    },
+    {
+      "id": "18256334-40a3-4241-8697-640660e7fed3",
+      "title": "Metamorphosis",
+      "authors": [
+        "Franz Kafka"
+      ],
+      "year": 2013,
+      "isbn": "",
+      "cover": "https://covers.openlibrary.org/b/id/12195215-L.jpg",
+      "rating": "perfection",
+      "finishedOn": "2026-05-06",
+      "note": "My first book, honestly the after reading it , I think I made the right decision to read this as the first book.\nit is short but it touches so many topics about modern adult life, especially the initial passage, broskey's first thought after finding out he's disability was that he's boss would be mad if he didn't go to work, damn that's relatable, \nthe change in the behaviour of the family members, was chef's kiss..\nreally really great book.",
+      "createdAt": "2026-12-26T14:34:24.700Z",
+      "updatedAt": "2026-12-26T14:37:28.662Z"
+    },
+    {
+      "id": "594ff24e-c160-4f7f-a377-2f15df178de9",
+      "title": "L’étranger",
+      "authors": [
+        "Albert Camus"
+      ],
+      "year": 1942,
+      "isbn": "",
+      "cover": "https://covers.openlibrary.org/b/id/13151269-L.jpg",
+      "rating": "goforit",
+      "finishedOn": "2026-06-01",
+      "note": "holy shit, this book completely threw me off, I was expecting something dull , more philosophical writing, but this was really fun to read, \ndon't misinterept I still got the philosophical diallema that the author wants us to read, but I liked the writing, \n\nthe (M.c) was a professional ragebaiter man, his character is really really interesting, \none tip, read the first line of the book after you finish the book once, it will hit different.",
+      "createdAt": "2026-12-26T15:06:25.704Z",
+      "updatedAt": "2026-12-26T15:09:32.057Z"
+    },
+    {
+      "id": "19c00487-ac86-4216-bdc0-967338ebffa3",
+      "title": "The Pearl",
+      "authors": [
+        "John Steinbeck"
+      ],
+      "year": 1945,
+      "isbn": "",
+      "cover": "https://covers.openlibrary.org/b/id/2523104-L.jpg",
+      "rating": "goforit",
+      "finishedOn": "2026-07-01",
+      "note": "I hate steinbeck , man this mf is a ragebaiter, every single time he kills someone, he knows he can save the characters or give them a different ending, \nbut jokes, aside a fantansic book, with a single story steinback touches multiple factors of our soceity, monopoly, classism, power inbalance, poor mindset, etc... \n\nand also the character dept, mind blowing, if only he loved his characters as we do and gave them a good ending.",
+      "createdAt": "2026-12-26T15:09:54.040Z",
+      "updatedAt": "2026-12-26T15:15:30.575Z"
+    }
+  ]
+}
