@@ -104,6 +104,7 @@ function bookView(id) {
   const b = store.book(id);
   if (!b) return missing();
   return h('div', {},
+    h('p', { class: 'back' }, h('a', { class: 'button', href: '#/' }, '← Back to shelf')),
     article(b, b.note),
     isLocal && h('div', { class: 'actions' },
       h('a', { class: 'button primary', href: `#/write/${b.id}` }, b.note ? 'Edit' : 'Write thoughts'),

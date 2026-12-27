@@ -44,6 +44,9 @@ button:disabled { opacity: .6; cursor: wait; }
 .shelf a:not(.button) { color: inherit; text-decoration: none; display: block; }
 .shelf h2 { font-size: 1.05rem; margin: 12px 0 2px; }
 .shelf p { margin: 0; color: var(--muted); font-size: .9rem; }
+/* Fixed title and author heights keep the ratings level across a row. */
+.shelf h2 { height: 2.4em; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.shelf p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 6px; }
 .shelf em { color: var(--muted); font-size: .85rem; }
 .shelf a:hover .cover { transform: translateY(-4px); box-shadow: 0 16px 28px rgb(0 0 0 / .28); }
 .empty { grid-column: 1 / -1; text-align: center; padding: 60px 0; color: var(--muted); }
@@ -67,6 +70,7 @@ button:disabled { opacity: .6; cursor: wait; }
 .verdicts input:focus-visible + .verdict { outline: 2px solid var(--tone); outline-offset: 2px; }
 
 .entry { max-width: 700px; margin: 0 auto; }
+.back { max-width: 700px; margin: 0 auto 24px; }
 .entry header, .write .head { display: flex; gap: 28px; align-items: flex-end; margin-bottom: 32px; }
 .entry header .cover { width: 150px; flex: none; }
 .entry h1 { margin: 0; font-size: 2.1rem; }
