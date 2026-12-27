@@ -57,32 +57,59 @@ function renderBar() {
 
 /* ---------- Library ---------- */
 
+let chosen = ''; // rating filter, remembered while you move between pages
+
 function libraryView() {
-  const all = store.books();
-  const grid = h('ul', { class: 'shelf' });
-  const filter = h('input', { type: 'search', placeholder: 'Search your shelf…', 'aria-label': 'Search your shelf', oninput: () => fill() });
+  const all = store.books().filter((b) => isLocal || b.note);
+  const shelf = h('div');
+  const search = h('input', { type: 'search', placeholder: 'Search your shelf…', 'aria-label': 'Search your shelf', oninput: () => fill() });
+  const chips = Object.entries({ '': 'All', ...VERDICTS }).map(([key, label]) => h('button', {
+    type: 'button',
+    class: `verdict ${key}`,
+    'data-key': key,
+    onclick: () => { chosen = key; fill(); },
+  }, label));
+
+  const dateOf = (b) => b.finishedOn || b.createdAt;
+
+  const card = (b) => h('li', {},
+    h('a', { href: `#/book/${b.id}` },
+      cover(b),
+      h('h2', {}, b.title),
+      h('p', {}, b.authors?.join(', ') || ''),
+      verdict(b.rating),
+      !b.note && h('em', {}, 'No thoughts yet')));
 
   function fill() {
-    const q = filter.value.trim().toLowerCase();
+    const q = search.value.trim().toLowerCase();
+    for (const chip of chips) chip.setAttribute('aria-pressed', String(chip.dataset.key === chosen));
     const shown = all
-      .filter((b) => (isLocal || b.note) && `${b.title} ${b.authors?.join(' ')} ${b.note}`.toLowerCase().includes(q))
-      .sort((a, b) => (b.finishedOn || b.createdAt).localeCompare(a.finishedOn || a.createdAt));
-    grid.replaceChildren(...shown.map((b) => h('li', {},
-      h('a', { href: `#/book/${b.id}` },
-        cover(b),
-        h('h2', {}, b.title),
-        h('p', {}, b.authors?.join(', ') || ''),
-        verdict(b.rating),
-        !b.note && h('em', {}, 'No thoughts yet')))));
+      .filter((b) => (!chosen || b.rating === chosen) && `${b.title} ${b.authors?.join(' ')} ${b.note}`.toLowerCase().includes(q))
+      .sort((a, b) => dateOf(b).localeCompare(dateOf(a)));
+
+    const years = new Map();
+    for (const b of shown) {
+      const year = b.finishedOn?.slice(0, 4) || 'Undated';
+      if (!years.has(year)) years.set(year, []);
+      years.get(year).push(b);
+    }
+    // Newest year first, undated books last.
+    const order = [...years.keys()].sort((a, b) => (a === 'Undated') - (b === 'Undated') || b.localeCompare(a));
+    shelf.replaceChildren(...order.map((year) => h('section', {},
+      h('h2', { class: 'year' }, year, h('span', {}, ` · ${years.get(year).length} ${years.get(year).length === 1 ? 'book' : 'books'}`)),
+      h('ul', { class: 'shelf' }, years.get(year).map(card)))));
+
     if (!shown.length) {
-      grid.replaceChildren(h('li', { class: 'empty' },
-        q ? 'Nothing matches that.' : 'The shelf is empty.',
-        !q && isLocal && h('a', { class: 'button primary', href: '#/add' }, 'Add your first book')));
+      shelf.replaceChildren(h('div', { class: 'empty' },
+        all.length ? 'Nothing matches that.' : 'The shelf is empty.',
+        !all.length && isLocal && h('a', { class: 'button primary', href: '#/add' }, 'Add your first book')));
     }
   }
 
   fill();
-  return h('div', {}, all.length > 1 && h('div', { class: 'filter' }, filter), grid);
+  return h('div', {},
+    all.length > 1 && h('div', { class: 'filter' }, search, h('div', { class: 'chips', role: 'group', 'aria-label': 'Filter by rating' }, chips)),
+    shelf);
 }
 
 /* ---------- Reading ---------- */
